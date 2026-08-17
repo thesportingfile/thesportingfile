@@ -2,7 +2,7 @@
 
 # THE SPORTING FILE
 
-<img src="https://avatars.githubusercontent.com/u/9950313?s=200&v=4" width="180" alt="The Sporting File Logo">
+<img src="https://res.cloudinary.com/ieem1ffu/image/upload/v1786966292/Asset_14_4x.png" width="180" alt="The Sporting File Logo">
 
 ### The stories behind the game.
 
